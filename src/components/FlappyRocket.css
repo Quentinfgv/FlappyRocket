@@ -1,0 +1,85 @@
+.game-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    user-select: none;
+}
+
+.game-canvas-container {
+    position: relative;
+    width: 480px;
+    max-width: 100%;
+    cursor: pointer;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 0 40px rgba(235, 17, 166, 0.25);
+}
+
+.game-canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.game-hint {
+    font-family: "Courier New", monospace;
+    color: #712567;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 0, 28, 0.541);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay-title {
+    font-family: "Courier New", monospace;
+    font-size: 32px;
+    font-weight: 900;
+    color: #3e086d;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+}
+
+.overlay-title.crash {
+    color: #6d169c;
+}
+
+.overlay-subtitle {
+    font-family: "Courier New", monospace;
+    color: #7799cc;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+.overlay-score {
+    font-family: "Courier New", monospace;
+    color: #aabbff;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.overlay-best {
+    font-family: "Courier New", monospace;
+    color: #7f450a;
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+
+.overlay-btn {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    color: #88aaff;
+    letter-spacing: 2px;
+    border: 1px solid #41195b;
+    padding: 10px 24px;
+    border-radius: 6px;
+}
